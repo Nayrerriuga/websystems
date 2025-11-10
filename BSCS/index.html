@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEMSU Lianga – BSCS | Accreditation Hub</title>
+   <link rel="icon" type="image/png" href="Assets/img/cite.ico">
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --nemsu-green: #2E7D32;
+      --nemsu-dark: #11311a;
+      --nemsu-accent: #00b894;
+    }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", sans-serif; }
+    /* Helper to keep Bootstrap & Tailwind from fighting too much */
+    .btn-nemsu { background: var(--nemsu-green); color: #fff; border-radius: 9999px; }
+    .btn-nemsu:hover { background: #256728; color: #fff; }
+    .glass { backdrop-filter: blur(6px); background: rgba(255,255,255,0.7); }
+    .shadow-soft { box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+    .section { scroll-margin-top: 96px; }
+
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+ 
+ <!-- Hero -->
+<header id="top" class="relative overflow-hidden">
+  <div class="relative">
+    <!-- Main Gradient Background -->
+    <div class="h-[45vh] lg:h-[40vh] w-full bg-gradient-to-br from-emerald-700 via-emerald-600 to-emerald-800 flex items-center justify-center relative overflow-hidden text-center">
+
+      <!-- Subtle tech grid -->
+      <div class="absolute inset-0 opacity-20" 
+           style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');">
+      </div>
+
+      <!-- Floating glowing circuit lines -->
+      <div class="absolute top-12 left-0 w-1/2 h-1 border-t-2 border-emerald-300 opacity-60 animate-pulse"></div>
+      <div class="absolute bottom-12 right-0 w-1/3 h-1 border-t-2 border-green-400 opacity-60 animate-pulse"></div>
+
+      <!-- Glowing dots -->
+      <div class="absolute top-20 left-1/4 w-3 h-3 bg-emerald-300 rounded-full animate-ping"></div>
+      <div class="absolute bottom-20 right-1/3 w-3 h-3 bg-green-400 rounded-full animate-ping"></div>
+
+      <!-- Floating BSCS symbols -->
+      <div class="absolute top-8 right-1/4 text-emerald-200 text-2xl font-bold opacity-60 animate-bounce">&lt;/&gt;</div>
+      <div class="absolute bottom-14 left-1/3 text-green-200 text-xl font-bold opacity-60 animate-bounce">1010</div>
+
+      <!-- Dark overlay for readability -->
+      <div class="absolute inset-0 bg-black/35"></div>
+
+      <!-- Content (Centered Text + Buttons) -->
+      <div class="relative container px-6 mx-auto text-white z-10">
+        <div class="max-w-3xl mx-auto text-center">
+          <h1 class="text-3xl md:text-4xl font-bold leading-tight tracking-wide drop-shadow-lg">
+            Bachelor of Science in Computer Science
+          </h1>
+          <h2 class="text-4xl md:text-6xl font-extrabold leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-200 via-green-300 to-green-500 drop-shadow-md">
+            AACCUP Level III Phase II
+          </h2>
+          <p class="mt-4 text-emerald-100/95 text-lg drop-shadow-sm">
+            Quick access to narrative profiles, areas of evaluation, compliance updates, 
+            and multimedia presentations for NEMSU Lianga Campus – BSCS.
+          </p>
+          <div class="mt-6 flex flex-wrap justify-center gap-3">
+            <a href="../index.html" class="btn btn-outline-light rounded-pill px-6 py-2.5 text-lg font-semibold shadow-md hover:bg-white/20">Home</a>
+            <a href="#resources" class="btn btn-outline-light rounded-pill px-6 py-2.5 text-lg font-semibold shadow-md hover:bg-white/20">View Areas</a>
+            <a href="#areas" class="btn btn-nemsu px-6 py-2.5 text-lg font-semibold shadow-md hover:brightness-110">Explore Compliance</a>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CITE Logo (left side) -->
+       <div class="absolute top-1/2 left-20 transform -translate-y-1/2 z-10">
+       <div class="w-40 h-40 sm:w-48 sm:h-48 lg:w-56 lg:h-56 flex items-center justify-center">
+        <img src="Assets/img/cite.png" alt="BSCS Logo" class="w-full h-full object-contain">
+    </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- About -->
+<section id="about" class="section py-8 lg:py-12 -mt-10">
+  <div class="container px-6 mx-auto">
+    <div class="grid lg:grid-cols-3 gap-8 items-start">
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">About the BSCS Program</h2>
+        <p class="text-slate-600 leading-relaxed">Graduates of the <span class="font-semibold" >Bachelor of Science in 
+          Computer Science (BSCS)</span> program are expected to become globally competent, innovative, and socially and ethically responsible computing 
+          professionals. With strong foundations in computing theories, algorithms, software design, and advanced technologies, they are prepared 
+          to pursue careers in research, software development, and systems innovation. As life-long learners, BSCS graduates are capable of advancing 
+          scientific knowledge, adapting to emerging technologies, and contributing to the country’s national development goals and the global computing 
+          community.</p>
+      </div>
+      
+      <div class="bg-white rounded-2xl shadow-soft p-5">
+        <h3 class="text-xl font-semibold mb-3">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a class="text-emerald-700 hover:underline" href="#resources">Areas of Evaluation</a></li>
+          <li><a class="text-emerald-700 hover:underline" href="#areas">Compliance to Recommendation Areas I – X</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Areas of Evaluation (Part 1) -->
+  <section id="resources" class="section py-10 lg:py-16 bg-white">
+  <div class="container px-6 mx-auto">
+    <div class="mb-6">
+      <h2 class="text-2xl md:text-3xl font-bold">Areas Of Evaluation</h2>
+    </div>
+
+    <!-- Grid container for all areas -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Area I -->
+      <div class="bg-slate-50 rounded-2xl p-5 shadow-soft">
+        <h3 class="text-lg font-semibold">Area I - Instruction</h3>
+        <div class="relative mt-3">
+  <a target="_blank" href="https://drive.google.com/file/d/1ZC9mm0KL_jjCSpomyKcUi5mpfiq5SKaZ/view?usp=sharing" class="block relative">
+    <img
+      src="https://drive.google.com/thumbnail?id=1ZC9mm0KL_jjCSpomyKcUi5mpfiq5SKaZ"
+      onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=No+Thumbnail';"
+      alt="Research Video"
+      class="rounded-xl w-full h-48 object-cover shadow-md border border-gray-200 bg-gray-200"
+      loading="lazy"
+      referrerpolicy="no-referrer"
+    >
+
+    <!-- Play button overlay -->
+    <div class="absolute inset-0 flex items-center justify-center bg-black/40 hover:bg-black/50 transition">
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           class="h-12 w-12 text-white" 
+           viewBox="0 0 16 16" 
+           fill="currentColor" 
+           aria-hidden="true">
+        <path d="M10.804 8.697l-5.482 3.15A.75.75 0 0 1 4 11.198V4.802a.75.75 0 0 1 1.322-.549l5.482 3.15a.75.75 0 0 1 0 1.294z"/>
+        <path d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0z"/>
+      </svg>
+    </div>
+  </a>
+</div>
+        <div class="flex flex-col mt-3 space-y-2">
+          <!-- Narrative Profile button -->
+          <a target="_blank" href="https://drive.google.com/file/d/1NWsvbtdceYaEHWAQCipW_lZUBWIidII4/view?usp=sharing"
+             class="btn btn-sm btn-outline-success rounded-pill font-bold text-lg w-fit">
+            Narrative Profile
+          </a>
+
+          <!-- Attachments list -->
+          <ul class="list-disc list-inside text-green-700 space-y-1">
+            <li><a target="_blank" href="https://drive.google.com/file/d/16bFgaU4qHDfKEPNRMZXpn_W5em1Q7jsB/view?usp=sharing" class="hover:underline">Partner Industry of the BSCS Program</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/1cE4Y78kytzd7O1qsczulCrradGMMggc7/view?usp=sharing" class="hover:underline">Reasonable Budget for BSCS Program</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/15Ft_2M4qhAbahQUhBX9yfW2Knbed_154/view?usp=sharing" class="hover:underline">Inventory Of Laboratory Equipment</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/15SmwsWyj6sN-VORP3lqQVOb6r_NP5fSa/view?usp=sharing" class="hover:underline">BSCS Faculty Profile</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/17Q0ivpewqUOvgPEu08F7S9CRhP0TKsd1/view?usp=sharing" class="hover:underline">BSCS Curriculum</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/17CQa0uNO_EQhNRPogMS4dZ15kv6KoH26/view?usp=sharing" class="hover:underline">COPC Certificate</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/1PKxWyp6htDiAPJ9rcUwRoKIXtl-DSE3U/view?usp=sharing" class="hover:underline">BSCS AACCUP Technical Review (Oct 1 – Sep 2025)</a></li>
+            <li><a target="_blank" href="https://drive.google.com/file/d/1mKLE6jMMNrCzReRcy52HvovdYI57nHNr/view?usp=sharing" class="hover:underline">Success Stories</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Area II -->
+      <div class="bg-slate-50 rounded-2xl p-5 shadow-soft">
+        <h3 class="text-lg font-semibold">Area II - Extension</h3>
+  <div class="relative mt-3">
+    <a target="_blank" href="https://drive.google.com/file/d/1yuR-9oNRAZ9Vdk5_aK_WZVy1AoFk921Z/view?usp=sharing" class="block relative">
+    <img src="https://drive.google.com/thumbnail?id=1yuR-9oNRAZ9Vdk5_aK_WZVy1AoFk921Z"
+      onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=No+Thumbnail';"
+      alt="Research Video"
+      class="rounded-xl w-full h-48 object-cover shadow-md border border-gray-200 bg-gray-200"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+
+    <!-- Play button overlay -->
+    <div class="absolute inset-0 flex items-center justify-center bg-black/40 hover:bg-black/50 transition">
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           class="h-12 w-12 text-white" 
+           viewBox="0 0 16 16" 
+           fill="currentColor" 
+           aria-hidden="true">
+        <path d="M10.804 8.697l-5.482 3.15A.75.75 0 0 1 4 11.198V4.802a.75.75 0 0 1 1.322-.549l5.482 3.15a.75.75 0 0 1 0 1.294z"/>
+        <path d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0z"/>
+      </svg>
+    </div>
+  </a>
+</div>
+        <div class="flex gap-2 flex-wrap mt-3">
+          <a target="_blank" href="https://drive.google.com/file/d/1egQVoZDBZlaLsAcZjoF3T0cN_4vPkT5k/view?usp=sharing"
+             class="btn btn-sm btn-outline-success rounded-pill">Narrative Profile</a>
+        </div>
+      </div>
+      
+      <!-- Area III -->
+      <div class="bg-slate-50 rounded-2xl p-5 shadow-soft">
+        <h3 class="text-lg font-semibold">Area III - Library</h3>
+        <div class="relative mt-3">
+  <a target="_blank" href="https://drive.google.com/file/d/1_rc_jOU6wO4eK8ML_ff1QzGuAEkHtDIt/view?usp=sharing" class="block relative">
+    <img
+      src="https://drive.google.com/thumbnail?id=1_rc_jOU6wO4eK8ML_ff1QzGuAEkHtDIt"
+      onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=No+Thumbnail';"
+      alt="Research Video"
+      class="rounded-xl w-full h-48 object-cover shadow-md border border-gray-200 bg-gray-200"
+      loading="lazy"
+      referrerpolicy="no-referrer"
+    >
+
+    <!-- Play button overlay -->
+    <div class="absolute inset-0 flex items-center justify-center bg-black/40 hover:bg-black/50 transition">
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           class="h-12 w-12 text-white" 
+           viewBox="0 0 16 16" 
+           fill="currentColor" 
+           aria-hidden="true">
+        <path d="M10.804 8.697l-5.482 3.15A.75.75 0 0 1 4 11.198V4.802a.75.75 0 0 1 1.322-.549l5.482 3.15a.75.75 0 0 1 0 1.294z"/>
+        <path d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0z"/>
+      </svg>
+    </div>
+  </a>
+</div>
+        <div class="flex gap-2 flex-wrap mt-3">
+          <a target="_blank" href="https://drive.google.com/file/d/1sfgcmdNGfJeEAgKvHvOrQelPMac-mZCl/view?usp=sharing"
+             class="btn btn-sm btn-outline-success rounded-pill">Narrative Profile</a>
+        </div>
+      </div>
+
+      <!-- Area IV -->
+      <div class="bg-slate-50 rounded-2xl p-5 shadow-soft">
+        <h3 class="text-lg font-semibold">Area IV - Faculty Development</h3>
+        <div class="relative mt-3">
+  <a target="_blank" href="https://drive.google.com/file/d/1PWF2Cm1eOtYm-UGgbzba-lE3ZEUh6efm/view?usp=sharing" class="block relative">
+    <img
+      src="https://drive.google.com/thumbnail?id=1PWF2Cm1eOtYm-UGgbzba-lE3ZEUh6efm"
+      onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=No+Thumbnail';"
+      alt="Research Video"
+      class="rounded-xl w-full h-48 object-cover shadow-md border border-gray-200 bg-gray-200"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <!-- Play button overlay -->
+    <div class="absolute inset-0 flex items-center justify-center bg-black/40 hover:bg-black/50 transition">
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           class="h-12 w-12 text-white" 
+           viewBox="0 0 16 16" 
+           fill="currentColor" 
+           aria-hidden="true">
+        <path d="M10.804 8.697l-5.482 3.15A.75.75 0 0 1 4 11.198V4.802a.75.75 0 0 1 1.322-.549l5.482 3.15a.75.75 0 0 1 0 1.294z"/>
+        <path d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0z"/>
+      </svg>
+    </div>
+  </a>
+</div>
+        <div class="flex gap-2 flex-wrap mt-3">
+          <a target="_blank" href="https://drive.google.com/file/d/1VqnifeJJfZJQNNdH_XE7OrVp0FjLxxTL/view?usp=sharing"
+             class="btn btn-sm btn-outline-success rounded-pill">Narrative Profile</a>
+        </div>
+      </div>
+
+    </div> <!-- end grid -->
+  </div>
+</section>
+
+  <!-- Areas of Evaluation -->
+  <section id="areas" class="section py-10 lg:py-16 bg-white">
+    <div class="container px-6 mx-auto">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl md:text-4xl font-bold">Compliance to Recommendation</h2>
+        <div class="w-full max-w-md ms-4">
+          <input id="areaSearch" type="text" class="form-control rounded-pill" placeholder="Search areas (e.g., Research, Library)" />
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="areasGrid">
+        <!-- Card Template -->
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area I - VMGO">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">I</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area I – VMGO</h3>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1389T3o8yv11XLYv7FiWyT8hnjhQ9qwa8/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1ZFGgnHFfK_PnplACS9IvWa1bj9irVU0J/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area II - Faculty">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">II</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area II – Faculty</h3>
+          </div>
+          <div class ="flex gap-2 flex-wrap mt-3">
+          <a href="https://drive.google.com/file/d/1Afb53YdPFItSBvLYmmsIwzPo1G6bfcLO/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/121Mh9UzmhNrkF6lyAGnAnxB_vwzNX-Jk/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area III - Curriculum and Instruction">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">III</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area III – Curriculum & Instruction</h3>
+          </div>
+          <div class ="flex gap-2 flex-wrap mt-3">
+          <a href="https://drive.google.com/file/d/1XRq5OzJLLSbH_qijThXnezHe9kuLFiPe/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1Lu8MkOgnhm-Lq_CsvB4azNOFTTXbO_z-/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area IV - Support to Students">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">IV</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area IV – Support to Students</h3>
+          </div>
+          <div class ="flex gap-2 flex-wrap mt-3">
+         <a href="https://drive.google.com/file/d/1vbK-x_JG5fb2uKmWtjShjWMmxILRo6-6/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1WhxbAJa7J5iahtdz45-K6ZVY4QfYGF0R/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area V - Research">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">V</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area V – Research</h3>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1V9GJpfb-fOcJ9-DLiElWsNVVBgkWyRz-/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/123GxluXLsBbLBEjg5yK0sxp1rr_xqnxO/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+           
+          </div>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area VI - Extension">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">VI</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area VI – Extension</h3>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1w_u1hpXr4fMyNZkPkCkIDsEvLJVCaThm/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1F_vCPAKJ-xmxJaiBR_U01nJfDk4e4LXq/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+           
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area VII - Library">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">VII</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area VII – Library</h3>
+          </div>
+          <div class ="flex gap-2 flex-wrap mt-3">
+            <a href="https://drive.google.com/file/d/1DTyE9Q_H2WJ8_hoxdejsGkAInoBgB8kP/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1Jp16SVJDpDVK_UTQGfUrHfpr81wTmUEZ/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+          </div>     
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area VIII - Physical Plant & Facilities">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">VIII</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area VIII – Physical Plant & Facilities</h3>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1mi9tx6QZinWePiLGP23YkuCIuXQ-Th58/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1dx6t8BJYq0c2TFO0UfyhkU9HLuCGX4lQ/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+           
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area IX - Laboratories">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">IX</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area IX – Laboratories</h3>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1HcAjHOQd0lzO_nXUId-8X5mM8eV5umh6/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/1bZX-8b2TvAykcku5A3vqHaTYimgQxhqv/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+           
+          </div>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-5 shadow-soft area-card" data-title="Area X - Administration">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 flex items-center justify-center">
+              <span class="fw-bold text-emerald-700">X</span>
+            </div>
+            <h3 class="m-0 text-lg font-semibold">Area X – Administration</h3>
+          </div>
+        <div>
+          <div class="flex gap-2 flex-wrap">
+            <a href="https://drive.google.com/file/d/1hnQR96lReuAgA8CidQlGsBbpjwsAXlm8/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Summary of Compliance</a>
+            <a href="https://drive.google.com/file/d/173nRiPh1QIIuhCFjKTBJ6x_f-vTyVjbW/view?usp=sharing" target="_blank" class="btn btn-sm btn-outline-success rounded-pill">Compliance to Recommendation</a>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  
+  <!-- Contact / Footer -->
+  <footer id="contacts" class="section border-t border-slate-200">
+    <div class="container px-6 mx-auto py-10 lg:py-16">
+      <div class="mt-10 pt-6 border-t text-sm text-slate-500">© NEMSU Lianga – Bachelor of Science in Computer Science. AACCUP ACCREDITATION <span id="year"></span> </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple client-side search for Areas grid
+    const search = document.getElementById('areaSearch');
+    const cards = Array.from(document.querySelectorAll('.area-card'));
+    search.addEventListener('input', () => {
+      const q = search.value.toLowerCase();
+      cards.forEach(c => {
+        const t = (c.dataset.title || '').toLowerCase();
+        c.style.display = t.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
